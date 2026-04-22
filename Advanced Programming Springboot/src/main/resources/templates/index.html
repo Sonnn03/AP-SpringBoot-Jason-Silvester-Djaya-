@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Portofolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+    <link th:href="@{/css/style.css}" rel="stylesheet"> 
+    <script th:src="@{/js/script.js}"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Tugas Bootstrap</div>
+        <ul>
+            <li><a href="#" class="active"><i class="fas fa-home"></i> Portfolio</a></li>
+            <li><a href="#"><i class="fas fa-star"></i> Experience</a></li>
+
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero-card">
+            <div class="hero-text">
+                <h1>Hallo saya <span class="name">Jason</span>,<br>Mahasiswa <span class="name">Jurusan IMT</span></h1>
+                <p>Halo! Perkenalkan nama saya Jason Silvester Djaya, biasa dipanggil Jason. Saya merupakan seorang Mahasiswa angkatan 
+                    Ke-lima di UC Makassar jurusan IMT spesialisasi Artificial Intelligence, dan saya senang untuk mempelajari hal-hal baru
+                    yang belum pernah saya pelajari sebelumnya.</p>
+                <div class="btn-group">
+                    <a href="#" class="btn btn-dark" onclick="showContact()">Kontak</a>
+                    <a href="#" class="btn btn-orange" onclick="showAddress()">Alamat</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="/images/image.png" alt="Jason Silvester Djaya">
+            </div>
+        </section>
+
+        <section class="section-card">
+            <h2>Pengalaman</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Organisasi/Kepanitiaan</th>
+                            <th>Divisi</th>
+                            <th>Tahun</th>
+                            <th>Ringkasan</th>
+                        </tr>
+                    </thead>
+                    <body>
+                        <tr>
+                            <td>Infinity</td>
+                            <td>Divisi Event</td>
+                            <td>2025</td>
+                            <td>Merancang & Melaksanakan Acara.</td>
+                        </tr>
+                        <tr>
+                            <td>NPLC 13th</td>
+                            <td>Keamanan & Kesehatan</td>
+                            <td>2026</td>
+                            <td>Menjaga Keamanan & Kesehatan Peserta.</td>
+                        </tr>
+                        <tr>
+                            <td>O'Week 2026</td>
+                            <td>Inventory & Resource Departement</td>
+                            <td>2026</td>
+                            <td>Memenuhi Kebutuhan Yang Diperlukan pada Hari-H.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
